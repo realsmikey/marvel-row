@@ -1,0 +1,23 @@
+{
+  "id": "custom.marvel.cinematic.universe",
+  "version": "1.0.0",
+  "name": "Marvel Cinematic Universe",
+  "description": "MCU movies and shows in release order.",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "idPrefixes": [
+    "tt"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "mcu",
+      "name": "Marvel Cinematic Universe"
+    }
+  ]
+}
